@@ -1,0 +1,6 @@
+pro\sky\telegrambot\model\NotificationTask.class
+pro\sky\telegrambot\scheduler\NotificationScheduler.class
+pro\sky\telegrambot\TelegramBotApplication.class
+pro\sky\telegrambot\configuration\TelegramBotConfiguration.class
+pro\sky\telegrambot\repository\NotificationTaskRepository.class
+pro\sky\telegrambot\listener\TelegramBotUpdatesListener.class
